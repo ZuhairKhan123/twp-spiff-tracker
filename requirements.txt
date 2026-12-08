@@ -1,0 +1,6 @@
+# TWP Spiff Tracker - Streamlit app
+streamlit>=1.50          # width="stretch" API; use_container_width is retired
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1            # reads .xlsx/.xlsm, writes the exported workbook
+xlrd>=2.0.1              # reads the carrier's legacy .xls reports

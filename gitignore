@@ -1,0 +1,20 @@
+# Carrier reports and exports - never commit business data to GitHub
+*.xls
+*.xlsx
+*.xlsm
+*.csv
+exports/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Streamlit local settings (may contain secrets)
+.streamlit/secrets.toml
+
+# OS cruft
+.DS_Store
+Thumbs.db
